@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Play } from 'lucide-react'
 import { VIDEO_URL } from '../config'
-import { useDemoAccess } from '../contexts/DemoAccessContext'
+import { DEMO_CTA_LABEL, useDemoAccess } from '../contexts/DemoAccessContext'
 import DashboardMockup from '../mockups/DashboardMockup'
 
 function toEmbedUrl(url) {
@@ -93,13 +93,13 @@ export default function VideoPlayer() {
               type="button"
               onClick={startPlayback}
               className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-white"
-              aria-label={hasVideo ? 'Reproduzir vídeo' : 'Abrir prefeitura demo'}
+              aria-label={hasVideo ? 'Reproduzir vídeo' : DEMO_CTA_LABEL}
             >
               <span className="flex h-16 w-16 items-center justify-center rounded-full bg-action shadow-float transition hover:scale-105 hover:bg-action-hover">
                 <Play className="ml-1 h-7 w-7 fill-white" />
               </span>
               <span className="text-sm font-medium tracking-wide">
-                {hasVideo ? 'Assistir apresentação' : 'Ver Prefeitura Demo'}
+                {hasVideo ? 'Assistir apresentação' : DEMO_CTA_LABEL}
               </span>
             </button>
           </>

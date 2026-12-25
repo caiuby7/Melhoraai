@@ -5,8 +5,11 @@ import Footer from './components/Footer'
 import Navbar from './components/Navbar'
 import WhatsAppButton from './components/WhatsAppButton'
 import { DemoAccessProvider } from './contexts/DemoAccessContext'
+import { initAnalytics } from './lib/analytics'
 import Landing from './pages/Landing'
+import NotFound from './pages/NotFound'
 import Privacidade from './pages/Privacidade'
+import Sobre from './pages/Sobre'
 import Termos from './pages/Termos'
 
 function HashScroll() {
@@ -27,6 +30,10 @@ function HashScroll() {
 }
 
 export default function App() {
+  useEffect(() => {
+    initAnalytics()
+  }, [])
+
   return (
     <BrowserRouter>
       <DemoAccessProvider>
@@ -38,8 +45,10 @@ export default function App() {
           <HashScroll />
           <Routes>
             <Route path="/" element={<Landing />} />
+            <Route path="/sobre" element={<Sobre />} />
             <Route path="/termos" element={<Termos />} />
             <Route path="/privacidade" element={<Privacidade />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
         <Footer />

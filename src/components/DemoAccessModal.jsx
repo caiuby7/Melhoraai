@@ -3,13 +3,14 @@ import DemoAccessForm from './DemoAccessForm'
 import Modal from './Modal'
 
 export default function DemoAccessModal() {
-  const { open, closeDemoAccess } = useDemoAccess()
+  const { open, closeDemoAccess, hasPublicDemo } = useDemoAccess()
+  if (hasPublicDemo) return null
 
   return (
-    <Modal open={open} onClose={closeDemoAccess} title="Acesso à Prefeitura Demo">
+    <Modal open={open} onClose={closeDemoAccess} title="Solicitar acesso à demonstração">
       <p className="mb-5 text-sm text-slate-600">
-        Informe seus dados para solicitar o ambiente de demonstração. Enviaremos o link e o
-        acesso para o e-mail institucional informado.
+        Não há demonstração pública aberta neste momento. Informe seus dados: a equipe libera o
+        acesso após o cadastro.
       </p>
       <DemoAccessForm compact />
     </Modal>

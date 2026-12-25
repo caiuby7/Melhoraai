@@ -23,19 +23,21 @@ export default function DashboardMockup({ compact = false }) {
   return (
     <div className={`overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-card ${compact ? 'h-full' : ''}`}>
       <div className="flex min-h-[320px]">
-        <aside className="hidden w-16 flex-col gap-3 bg-navy p-3 sm:flex">
+        <aside className="hidden w-16 flex-col gap-3 bg-navy p-3 sm:flex" aria-hidden="true">
           <span className="h-8 w-8 rounded-lg bg-action/80" />
           <span className="h-8 w-8 rounded-lg bg-white/10" />
           <span className="h-8 w-8 rounded-lg bg-white/10" />
           <span className="h-8 w-8 rounded-lg bg-white/10" />
         </aside>
         <div className="flex-1 bg-canvas p-4 sm:p-5">
-          <div className="mb-4 flex items-center justify-between">
+          <div className="mb-3 flex items-center justify-between gap-3">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Cockpit municipal</p>
               <p className="text-sm font-semibold text-navy">Painel do prefeito</p>
             </div>
-            <span className="rounded-full bg-action-soft px-2.5 py-1 text-[11px] font-semibold text-action">Ao vivo</span>
+            <span className="rounded-full bg-amber-50 px-2.5 py-1 text-[11px] font-semibold text-amber-800">
+              Dados ilustrativos da interface
+            </span>
           </div>
           <div className="grid grid-cols-3 gap-2">
             {KPIS.map((kpi) => (
@@ -47,7 +49,7 @@ export default function DashboardMockup({ compact = false }) {
           </div>
           <div className="mt-3 rounded-xl bg-white p-3 shadow-sm">
             <p className="mb-2 text-[11px] font-semibold text-navy">Mapa de calor das demandas</p>
-            <div className="grid grid-cols-7 gap-1">
+            <div className="grid grid-cols-7 gap-1" aria-hidden="true">
               {CELLS.map((value, index) => (
                 <span
                   key={index}
@@ -60,7 +62,7 @@ export default function DashboardMockup({ compact = false }) {
           {!compact && (
             <div className="mt-3 space-y-2">
               {[
-                ['Iluminação — Centro', 'Triagem automática'],
+                ['Iluminação — Centro', 'Triagem'],
                 ['Pavimentação — Norte', 'Secretaria de Obras'],
               ].map(([title, meta]) => (
                 <div key={title} className="flex items-center justify-between rounded-lg bg-white px-3 py-2 text-xs shadow-sm">
