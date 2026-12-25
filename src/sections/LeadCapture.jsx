@@ -2,6 +2,7 @@ import Button from '../components/Button'
 import LeadForm from '../components/LeadForm'
 import WhatsAppIcon from '../components/WhatsAppIcon'
 import { WHATSAPP_DEMO_TEXT, WHATSAPP_DISPLAY, whatsappUrl } from '../config'
+import { track } from '../lib/analytics'
 
 export default function LeadCapture() {
   return (
@@ -9,10 +10,11 @@ export default function LeadCapture() {
       <div className="container-page grid items-start gap-10 lg:grid-cols-2">
         <div>
           <p className="text-sm font-semibold uppercase tracking-wider text-action">Para gestores públicos</p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-navy">Agende uma apresentação técnica</h2>
+          <h2 className="mt-2 text-3xl font-bold tracking-tight text-navy">Quero o MelhoraAi na minha cidade</h2>
           <p className="mt-4 text-slate-600">
-            Prefeitos, secretários, vereadores e assessores: mostre o MelhoraAi em operação,
-            com o painel, o mapa de calor e o fluxo do cidadão.
+            Prefeitos, secretários, vereadores e assessores: agende uma apresentação. No modelo
+            atual, a licença do software é gratuita para o município elegível, conforme escopo e
+            formalização. Serviços adicionais, se houver, são definidos antes do início.
           </p>
           <Button
             href={whatsappUrl(WHATSAPP_DEMO_TEXT)}
@@ -20,6 +22,7 @@ export default function LeadCapture() {
             className="mt-6"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => track('cta_whatsapp', { origem: 'contato-prefeitura' })}
           >
             <WhatsAppIcon className="h-5 w-5" />
             Falar no WhatsApp {WHATSAPP_DISPLAY}

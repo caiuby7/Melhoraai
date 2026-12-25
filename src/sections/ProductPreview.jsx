@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { ArrowRight } from 'lucide-react'
 import Button from '../components/Button'
-import { useDemoAccess } from '../contexts/DemoAccessContext'
+import { DEMO_CTA_LABEL, useDemoAccess } from '../contexts/DemoAccessContext'
 import CitizenAppMockup from '../mockups/CitizenAppMockup'
 import DashboardMockup from '../mockups/DashboardMockup'
 
@@ -63,18 +63,23 @@ export default function ProductPreview() {
               <div>
                 <h3 className="text-2xl font-bold text-navy">Dashboard web do gestor</h3>
                 <p className="mt-3 text-slate-600">
-                  Cockpit com gráficos, indicadores e mapa de calor. Priorize regiões críticas
-                  e direcione secretarias com evidência, não com achismo.
+                  Cockpit com indicadores e mapa de calor. A gestão prioriza regiões e direciona
+                  secretarias com base nas demandas registradas. Os números do painel são dados
+                  ilustrativos da interface.
                 </p>
               </div>
             </div>
           )}
         </div>
 
-        <p className="mt-10 text-center text-sm text-slate-600">
+        <p className="mx-auto mt-8 max-w-2xl rounded-xl bg-amber-100 px-4 py-3 text-center text-sm font-semibold text-amber-950">
+          Dados ilustrativos da interface. Os números e o mapa do painel são exemplos visuais, não resultados de um município.
+        </p>
+
+        <p className="mt-4 text-center text-sm text-slate-600">
           Quer navegar no painel completo?{' '}
           <Button type="button" variant="outline" size="sm" className="ml-2" onClick={openDemoAccess}>
-            Acessar Prefeitura Demo
+            {DEMO_CTA_LABEL}
             <ArrowRight className="h-4 w-4" />
           </Button>
         </p>

@@ -15,7 +15,9 @@ export default function CitizensCta({ onOpenIndicate }) {
                 Quer ver o MelhoraAi funcionando na sua cidade?
               </h2>
               <p className="mt-3 text-slate-300">
-                Indique sua prefeitura. Levamos a demonstração até o gabinete e o secretariado.
+                O uso pelo cidadão acontece nos municípios participantes. Indique sua prefeitura
+                para uma conversa com a gestão local. Não há disponibilidade automática onde ainda
+                não existe implantação.
               </p>
             </div>
             <Button type="button" size="lg" onClick={onOpenIndicate}>

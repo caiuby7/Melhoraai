@@ -1,6 +1,10 @@
 import { WEB3FORMS_ACCESS_KEY } from '../config'
 
 export async function submitWeb3Form(fields) {
+  if (!WEB3FORMS_ACCESS_KEY) {
+    throw new Error('Destino de e-mail do formulário não configurado.')
+  }
+
   const formData = new FormData()
   formData.append('access_key', WEB3FORMS_ACCESS_KEY)
 

@@ -10,6 +10,9 @@ export default function CitizenAppMockup() {
           <span>5G</span>
         </div>
         <div className="px-4 pb-5">
+          <p className="mb-2 rounded-md bg-amber-100 px-2 py-1 text-center text-[10px] font-bold uppercase tracking-wide text-amber-950">
+            Exemplo de interface
+          </p>
           <p className="text-xs font-semibold uppercase tracking-wider text-action">Nova ocorrência</p>
           <h3 className="mt-1 text-lg font-bold text-navy">Iluminação pública</h3>
           <p className="mt-1 text-xs text-slate-500">Poste apagado na esquina — envie foto e localização.</p>
@@ -32,7 +35,7 @@ export default function CitizenAppMockup() {
           <div className="mt-4 rounded-xl bg-action py-2.5 text-center text-sm font-semibold text-white">
             Enviar chamado
           </div>
-          <p className="mt-3 text-center text-[10px] text-slate-400">Acompanhe o status em tempo real</p>
+          <p className="mt-3 text-center text-[10px] text-slate-400">Exemplo de acompanhamento do chamado</p>
         </div>
       </div>
     </div>

@@ -4,22 +4,22 @@ const ITEMS = [
   {
     icon: Smartphone,
     title: 'Para o Cidadão',
-    text: 'Abertura rápida de chamados via celular, sem burocracia, com acompanhamento de status em tempo real.',
+    text: 'Abertura de chamados pelo celular, com foto e localização, e acompanhamento do status. O uso acontece nos municípios participantes.',
   },
   {
     icon: Map,
     title: 'Para o Gestor Público',
-    text: 'Painel administrativo (Cockpit) com mapa de calor das demandas, relatórios georreferenciados e triagem automatizada.',
+    text: 'Painel administrativo (Cockpit) com mapa de calor das demandas, relatórios georreferenciados e triagem das ocorrências.',
   },
   {
     icon: Gauge,
     title: 'Para a Operação',
-    text: 'Redução drástica de prazos de atendimento, otimização de rotas de equipes e economia de recursos públicos.',
+    text: 'Objetivo de organizar prazos, rotas das equipes e o uso de recursos públicos. O resultado depende da operação de cada município.',
   },
   {
     icon: ShieldCheck,
-    title: 'Transparência e Governança',
-    text: 'Dados claros para prestação de contas à população e órgãos de controle.',
+    title: 'Registro para a gestão municipal',
+    text: 'O painel organiza as ocorrências para a prefeitura acompanhar o atendimento. A prestação de contas continua sob responsabilidade do município e dos seus processos.',
   },
 ]
 
