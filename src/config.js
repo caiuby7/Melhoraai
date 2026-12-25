@@ -27,9 +27,10 @@ export const APP_LOGIN_URL =
   publicHttpsUrl(import.meta.env.VITE_APP_LOGIN_URL) ||
   (APP_URL ? `${APP_URL}/login-prefeitura` : '')
 
+// O site publicado usa o mesmo login municipal para "Acesso Administrativo".
+// Não inventar outro caminho. URL própria só entra por VITE_ADMIN_LOGIN_URL.
 export const ADMIN_LOGIN_URL =
-  publicHttpsUrl(import.meta.env.VITE_ADMIN_LOGIN_URL) ||
-  (APP_URL ? `${APP_URL}/admin/login` : '')
+  publicHttpsUrl(import.meta.env.VITE_ADMIN_LOGIN_URL) || APP_LOGIN_URL
 
 export const LOGIN_URL = APP_LOGIN_URL
 
@@ -48,6 +49,7 @@ export const HAS_LEAD_DESTINATION = Boolean(
 
 export const ANALYTICS_PROVIDER = (import.meta.env.VITE_ANALYTICS_PROVIDER || '').trim()
 export const ANALYTICS_ID = (import.meta.env.VITE_ANALYTICS_ID || '').trim()
+export const HAS_ANALYTICS = Boolean(ANALYTICS_PROVIDER && ANALYTICS_ID)
 
 export const VIDEO_URL =
   import.meta.env.VITE_VIDEO_URL || '/videos/comercial-prefeitos.mp4'

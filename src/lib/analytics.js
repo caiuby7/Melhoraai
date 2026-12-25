@@ -1,10 +1,23 @@
-import { ANALYTICS_ID, ANALYTICS_PROVIDER } from '../config'
+import { ANALYTICS_ID, ANALYTICS_PROVIDER, HAS_ANALYTICS } from '../config'
+
+const CONSENT_KEY = 'melhoraai-analytics-consent'
 
 let loaded = false
 
+export function getAnalyticsConsent() {
+  if (typeof window === 'undefined') return 'unset'
+  return window.localStorage.getItem(CONSENT_KEY) || 'unset'
+}
+
+export function setAnalyticsConsent(value) {
+  window.localStorage.setItem(CONSENT_KEY, value)
+  if (value === 'granted') initAnalytics()
+}
+
 export function initAnalytics() {
   if (loaded || typeof window === 'undefined') return
-  if (!ANALYTICS_ID || !ANALYTICS_PROVIDER) return
+  if (!HAS_ANALYTICS) return
+  if (getAnalyticsConsent() !== 'granted') return
 
   window.dataLayer = window.dataLayer || []
 
@@ -25,6 +38,7 @@ export function initAnalytics() {
 
 export function track(event, payload = {}) {
   if (typeof window === 'undefined') return
+  if (!HAS_ANALYTICS || getAnalyticsConsent() !== 'granted') return
   window.dataLayer = window.dataLayer || []
   window.dataLayer.push({ event, ...payload })
   if (typeof window.gtag === 'function') {
