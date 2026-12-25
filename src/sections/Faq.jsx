@@ -1,7 +1,7 @@
 const ITEMS = [
   {
     q: 'A prefeitura paga quanto?',
-    a: 'A licença do software é gratuita para o município no modelo atual. Escopo de implantação, integrações ou serviços adicionais, se houver, são definidos e formalizados antes do início.',
+    a: 'No modelo atual, a licença do software é gratuita para o município elegível, conforme o instrumento formalizado. Implantação, integrações ou serviços adicionais, se houver, são definidos antes do início. A gratuidade da licença não significa que toda a operação da prefeitura fique sem custo.',
   },
   {
     q: 'Precisa de licitação?',

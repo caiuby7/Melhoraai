@@ -72,7 +72,7 @@ export default function ProductPreview() {
           )}
         </div>
 
-        <p className="mt-8 text-center text-sm font-medium text-amber-800">
+        <p className="mx-auto mt-8 max-w-2xl rounded-xl bg-amber-100 px-4 py-3 text-center text-sm font-semibold text-amber-950">
           Dados ilustrativos da interface. Os números e o mapa do painel são exemplos visuais, não resultados de um município.
         </p>
 

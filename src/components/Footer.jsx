@@ -20,8 +20,8 @@ export default function Footer() {
             <Logo />
           </span>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">
-            Gestão urbana para prefeituras. A licença do software é gratuita para o município no
-            modelo atual; a operação é viabilizada por patrocinadores.
+            Gestão urbana para prefeituras. No modelo atual, a licença do software é gratuita para
+            o município elegível, conforme formalização; a operação é viabilizada por patrocinadores.
           </p>
           <ul className="mt-4 space-y-1 text-sm text-slate-400">
             <li>Razão social: {INSTITUTIONAL.razaoSocial}</li>

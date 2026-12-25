@@ -42,7 +42,7 @@ export default function Landing() {
     <>
       <Seo
         title="MelhoraAi — Gestão urbana inteligente para prefeituras"
-        description="MelhoraAi: o cidadão registra ocorrências de zeladoria e a prefeitura acompanha em mapa e indicadores. Licença 100% gratuita para prefeituras no modelo atual, financiada por patrocinadores."
+        description="MelhoraAi: o cidadão registra ocorrências de zeladoria e a prefeitura acompanha em mapa e indicadores. No modelo atual, a licença do software é gratuita para prefeituras elegíveis, conforme formalização, e o projeto é financiado por patrocinadores."
         path="/"
         jsonLd={JSON_LD}
       />

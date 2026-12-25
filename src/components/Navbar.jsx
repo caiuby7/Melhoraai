@@ -43,8 +43,19 @@ export default function Navbar() {
               Entrar
             </Button>
           )}
-          <Button type="button" size="sm" onClick={openDemoAccess}>
+          <button
+            type="button"
+            className="text-sm font-medium text-slate-600 transition hover:text-navy"
+            onClick={openDemoAccess}
+          >
             {DEMO_CTA_LABEL}
+          </button>
+          <Button
+            href="/#contato"
+            size="sm"
+            onClick={() => track('cta_prefeitura', { origem: 'navbar' })}
+          >
+            Quero na minha cidade
           </Button>
         </div>
 
@@ -80,14 +91,24 @@ export default function Navbar() {
                 </Button>
               )}
               <Button
+                href="/#contato"
+                onClick={() => {
+                  setOpen(false)
+                  track('cta_prefeitura', { origem: 'menu-mobile' })
+                }}
+              >
+                Quero na minha cidade
+              </Button>
+              <button
                 type="button"
+                className="rounded-lg px-3 py-3 text-center text-sm font-medium text-slate-700 hover:bg-slate-50"
                 onClick={() => {
                   setOpen(false)
                   openDemoAccess()
                 }}
               >
                 {DEMO_CTA_LABEL}
-              </Button>
+              </button>
               <a
                 href="/#patrocinio"
                 onClick={() => {
@@ -96,7 +117,7 @@ export default function Navbar() {
                 }}
                 className="rounded-lg px-3 py-3 text-center text-sm font-semibold text-action"
               >
-                Seja patrocinador
+                Falar sobre patrocínio
               </a>
             </div>
           </nav>

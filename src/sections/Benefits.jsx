@@ -18,8 +18,8 @@ const ITEMS = [
   },
   {
     icon: ShieldCheck,
-    title: 'Transparência e Governança',
-    text: 'Dados para prestação de contas à população e órgãos de controle, com a gestão sob responsabilidade da prefeitura.',
+    title: 'Registro para a gestão municipal',
+    text: 'O painel organiza as ocorrências para a prefeitura acompanhar o atendimento. A prestação de contas continua sob responsabilidade do município e dos seus processos.',
   },
 ]
 

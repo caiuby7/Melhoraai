@@ -18,7 +18,7 @@ const BLOCKS = [
     text: 'Definidas caso a caso. Não prometemos exposição dentro de canais oficiais da prefeitura sem autorização formal. Não há cotas ou valores publicados neste momento.',
   },
   {
-    title: 'Governança e transparência',
+    title: 'Governança',
     text: 'O patrocínio não compra prioridade de atendimento, não dá acesso a dados pessoais de cidadãos e não interfere em decisões administrativas. Relatórios, quando houver, são agregados.',
   },
 ]

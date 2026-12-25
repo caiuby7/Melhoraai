@@ -1,7 +1,7 @@
 const STEPS = [
   {
     title: 'A prefeitura adere sem pagar licença',
-    text: 'No modelo atual, o município não paga licença do software, conforme escopo e formalização definidos com a prefeitura. Implantação, integrações ou serviços adicionais, se houver, são combinados antes do início.',
+    text: 'No modelo atual, municípios elegíveis não pagam a licença do software, conforme escopo e instrumento formalizados. Implantação, integrações ou serviços adicionais, se houver, são combinados antes do início. A gratuidade da licença não cobre automaticamente toda a operação da prefeitura.',
   },
   {
     title: 'Patrocinadores viabilizam a operação',
@@ -12,8 +12,8 @@ const STEPS = [
     text: 'A administração municipal continua responsável pelos serviços e pelos dados. O patrocinador não decide prioridades de atendimento e não acessa dados pessoais de cidadãos.',
   },
   {
-    title: 'Transparência com dados agregados',
-    text: 'Resultados e indicadores agregados podem ser reportados com transparência, respeitando a LGPD e as regras do município.',
+    title: 'Indicadores agregados, quando autorizados',
+    text: 'Quando o município autorizar, indicadores agregados podem ser compartilhados. Isso não substitui a prestação de contas da prefeitura e respeita a LGPD.',
   },
 ]
 
@@ -25,8 +25,9 @@ export default function Funding() {
           <p className="text-sm font-semibold uppercase tracking-wider text-action">Modelo do projeto</p>
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-navy">Como funciona o financiamento</h2>
           <p className="mt-3 text-slate-600">
-            Gratuito para a prefeitura. Financiado por patrocinadores que apoiam a zeladoria da
-            cidade — sem acesso a dados de cidadãos e sem influência nas decisões públicas.
+            No modelo atual, a licença do software é gratuita para prefeituras elegíveis, conforme
+            formalização. O projeto é financiado por patrocinadores, sem acesso a dados de cidadãos
+            e sem influência nas decisões públicas.
           </p>
         </div>
 

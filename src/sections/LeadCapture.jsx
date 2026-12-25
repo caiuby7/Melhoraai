@@ -12,8 +12,9 @@ export default function LeadCapture() {
           <p className="text-sm font-semibold uppercase tracking-wider text-action">Para gestores públicos</p>
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-navy">Quero o MelhoraAi na minha cidade</h2>
           <p className="mt-4 text-slate-600">
-            Prefeitos, secretários, vereadores e assessores: agende uma apresentação. A licença do
-            software é gratuita para o município no modelo atual, conforme escopo e formalização.
+            Prefeitos, secretários, vereadores e assessores: agende uma apresentação. No modelo
+            atual, a licença do software é gratuita para o município elegível, conforme escopo e
+            formalização. Serviços adicionais, se houver, são definidos antes do início.
           </p>
           <Button
             href={whatsappUrl(WHATSAPP_DEMO_TEXT)}

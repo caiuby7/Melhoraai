@@ -1,7 +1,6 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { Play } from 'lucide-react'
 import { VIDEO_URL } from '../config'
-import { DEMO_CTA_LABEL, useDemoAccess } from '../contexts/DemoAccessContext'
 import DashboardMockup from '../mockups/DashboardMockup'
 
 function toEmbedUrl(url) {
@@ -37,14 +36,20 @@ function isDirectVideo(url) {
 
 export default function VideoPlayer() {
   const [playing, setPlaying] = useState(false)
-  const { openDemoAccess } = useDemoAccess()
+  const videoRef = useRef(null)
   const fileUrl = isDirectVideo(VIDEO_URL) ? VIDEO_URL : ''
   const embedUrl = useMemo(() => (fileUrl ? '' : toEmbedUrl(VIDEO_URL)), [fileUrl])
   const hasVideo = Boolean(fileUrl || embedUrl)
 
   const startPlayback = () => {
-    if (hasVideo) setPlaying(true)
-    else openDemoAccess()
+    if (!hasVideo) return
+    setPlaying(true)
+    const video = videoRef.current
+    if (!video) return
+    video.muted = false
+    video.controls = true
+    const playAttempt = video.play()
+    if (playAttempt?.catch) playAttempt.catch(() => {})
   }
 
   return (
@@ -53,18 +58,22 @@ export default function VideoPlayer() {
       className="section-anchor overflow-hidden rounded-2xl border border-white/10 bg-navy shadow-float"
     >
       <div className="relative aspect-video bg-slate-900">
-        {playing && fileUrl ? (
+        {fileUrl ? (
           <video
-            className="h-full w-full object-cover"
+            ref={videoRef}
+            className={`h-full w-full object-cover ${playing ? '' : 'absolute inset-0 opacity-70'}`}
             src={fileUrl}
-            controls
-            autoPlay
+            controls={playing}
+            muted={!playing}
             playsInline
+            preload="metadata"
             title="Comercial MelhoraAi para prefeitos"
+            aria-hidden={!playing}
           >
             Seu navegador não reproduz vídeo HTML5.
           </video>
-        ) : playing && embedUrl ? (
+        ) : null}
+        {playing && embedUrl ? (
           <iframe
             title="Vídeo explicativo MelhoraAi"
             src={embedUrl}
@@ -72,38 +81,31 @@ export default function VideoPlayer() {
             allow="autoplay; encrypted-media; picture-in-picture"
             allowFullScreen
           />
-        ) : (
+        ) : !playing ? (
           <>
-            {fileUrl ? (
-              <video
-                className="absolute inset-0 h-full w-full object-cover opacity-70"
-                src={fileUrl}
-                muted
-                playsInline
-                preload="metadata"
-                aria-hidden="true"
-              />
-            ) : (
+            {!fileUrl ? (
               <div className="absolute inset-0 origin-top scale-[0.92] opacity-80">
                 <DashboardMockup compact />
               </div>
-            )}
-            <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/25 to-navy/10" />
-            <button
-              type="button"
-              onClick={startPlayback}
-              className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-white"
-              aria-label={hasVideo ? 'Reproduzir vídeo' : DEMO_CTA_LABEL}
-            >
-              <span className="flex h-16 w-16 items-center justify-center rounded-full bg-action shadow-float transition hover:scale-105 hover:bg-action-hover">
-                <Play className="ml-1 h-7 w-7 fill-white" />
-              </span>
-              <span className="text-sm font-medium tracking-wide">
-                {hasVideo ? 'Assistir apresentação' : DEMO_CTA_LABEL}
-              </span>
-            </button>
+            ) : null}
+            {hasVideo ? (
+              <>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/25 to-navy/10" />
+                <button
+                  type="button"
+                  onClick={startPlayback}
+                  className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-white"
+                  aria-label="Assistir o vídeo"
+                >
+                  <span className="flex h-16 w-16 items-center justify-center rounded-full bg-action shadow-float transition hover:scale-105 hover:bg-action-hover">
+                    <Play className="ml-1 h-7 w-7 fill-white" />
+                  </span>
+                  <span className="text-sm font-medium tracking-wide">Assistir o vídeo</span>
+                </button>
+              </>
+            ) : null}
           </>
-        )}
+        ) : null}
       </div>
     </div>
   )
