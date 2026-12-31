@@ -1,0 +1,4 @@
+pillow==13.0.0
+numpy==2.6.0
+PyYAML==6.0.5
+edge-tts==7.4.3

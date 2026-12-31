@@ -1,0 +1,101 @@
+# Pitch MelhoraAi — piloto sandbox em Curitiba (3 a 5 min, 16:9, pt-BR).
+# As cenas de sistema usam capturas reais da interface. Não afirma adesão, resultados ou números oficiais.
+
+aula: pitch-curitiba-sandbox
+titulo: "MelhoraAi — piloto sandbox em Curitiba"
+fps: 30
+palavras_por_segundo: 2.35
+audio_dir: audio
+saida_dir: output
+
+cenas:
+  - id: p1-01
+    tipo: abertura
+    rotulo: Abertura
+    falas:
+      - texto: Este vídeo apresenta o MelhoraAi e uma proposta de piloto sandbox em Curitiba.
+        pausa: 0.5
+      - texto: As telas desta apresentação são capturas reais do sistema, com registros já existentes. Ela não afirma adesão, resultados ou números oficiais da cidade.
+        pausa: 0.45
+      - texto: O percurso tem seis momentos. O problema urbano, o registro com foto e localização, o painel com mapa de calor, o apoio da inteligência artificial, o uso gratuito após a adesão e o convite ao piloto.
+        pausa: 0.7
+
+  - id: p1-02
+    tipo: problema
+    rotulo: Problema urbano
+    falas:
+      - texto: Nas cidades, problemas de zeladoria aparecem no dia a dia. Um ponto de iluminação apagado, uma via danificada, lixo acumulado, uma calçada irregular.
+        pausa: 0.4
+      - texto: Para o cidadão, relatar nem sempre é simples. Muitas vezes falta um caminho claro, com evidência e com o local certo.
+        pausa: 0.4
+      - texto: Para a prefeitura, o desafio seguinte é organizar pedidos espalhados e decidir o que priorizar.
+        pausa: 0.4
+      - texto: Sem um registro padronizado, fica difícil comparar ocorrências, ver concentração por região e escolher o que atender primeiro com base no que foi realmente reportado.
+        pausa: 0.65
+
+  - id: p1-03
+    tipo: cidadao
+    rotulo: Foto e localização
+    falas:
+      - texto: No MelhoraAi, o cidadão registra a ocorrência pelo celular.
+        pausa: 0.35
+      - texto: Ele informa o tipo do problema, anexa uma foto e envia a localização.
+        pausa: 0.35
+      - texto: O chamado chega com evidência visual e com o ponto no mapa. As telas deste vídeo são capturas reais do sistema.
+        pausa: 0.4
+      - texto: Esse registro reduz a dependência de relatos incompletos. A prefeitura passa a ver o que aconteceu e onde, a partir do que o cidadão enviou.
+        pausa: 0.65
+
+  - id: p1-04
+    tipo: painel
+    rotulo: Mapa de calor
+    falas:
+      - texto: Na prefeitura, o painel reúne as ocorrências e mostra um mapa de calor.
+        pausa: 0.4
+      - texto: Onde há mais registros, a intensidade aumenta. Isso ajuda a enxergar concentração e a organizar a fila de atendimento.
+        pausa: 0.4
+      - texto: O mapa de calor desta cena é a tela real do painel, com os registros do ambiente capturado, e não descreve dados oficiais de Curitiba.
+        pausa: 0.4
+      - texto: O painel serve para o gestor ler a fila com mais clareza. Ele não substitui a análise da equipe, e os valores visíveis nesta tela não são indicadores oficiais.
+        pausa: 0.65
+
+  - id: p1-05
+    tipo: ia_decisao
+    rotulo: IA e decisão do servidor
+    falas:
+      - texto: A inteligência artificial ajuda na priorização. Ela pode sugerir uma ordem de atenção a partir das ocorrências registradas.
+        pausa: 0.4
+      - texto: Essa sugestão não decide no lugar da gestão. A decisão final é sempre do servidor público.
+        pausa: 0.4
+      - texto: O servidor confere o contexto, ajusta a prioridade e define o encaminhamento.
+        pausa: 0.4
+      - texto: A tecnologia apoia a leitura do problema. A responsabilidade da decisão permanece com a prefeitura.
+        pausa: 0.65
+
+  - id: p1-06
+    tipo: gratuito
+    rotulo: Uso gratuito após a adesão
+    falas:
+      - texto: Depois da adesão do município, o uso é gratuito para a prefeitura e para o cidadão.
+        pausa: 0.4
+      - texto: O cidadão registra a ocorrência sem pagar pelo canal. A prefeitura usa o painel para organizar o atendimento.
+        pausa: 0.4
+      - texto: Esta fala descreve a proposta do modelo. Ela não afirma que a adesão já tenha ocorrido.
+        pausa: 0.4
+      - texto: O uso pelo cidadão depende da adesão da gestão local. Sem essa adesão, esta apresentação não trata o serviço como já disponível na cidade.
+        pausa: 0.65
+
+  - id: p1-07
+    tipo: piloto
+    rotulo: Piloto e próximos passos
+    falas:
+      - texto: A proposta é um piloto sandbox em Curitiba, para apresentar o fluxo em ambiente controlado.
+        pausa: 0.4
+      - texto: O recorte cobre o registro com foto e localização, o painel com mapa de calor e o apoio da inteligência artificial, sempre com decisão do servidor.
+        pausa: 0.4
+      - texto: Os próximos passos são apresentar o sandbox, alinhar o piloto com a gestão e definir como o município avalia o uso.
+        pausa: 0.4
+      - texto: O convite é conversar sobre esse piloto em Curitiba.
+        pausa: 0.45
+      - texto: Se a proposta fizer sentido para a gestão, o próximo passo é essa conversa sobre o sandbox, com escopo combinado antes de qualquer uso pela população.
+        pausa: 1.0
