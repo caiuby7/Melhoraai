@@ -68,9 +68,6 @@ class Renderizador:
         d = Desenho(img, self.fontes, self.escala)
         CENAS[cena.tipo](d, Ctx(cena, local))
 
-        if cena.rotulo:
-            d.texto(cena.rotulo.upper(), 72, 78, 18, "semi", "cinza", "esq", alpha=200)
-
         fade = min(
             progresso(local, 0, FADE, ease_in_out),
             1 - progresso(local, cena.dur - FADE, FADE, ease_in_out),
@@ -170,15 +167,29 @@ def folha(rend, cenas, saida: Path, colunas=4):
     print(f"Folha: {saida}")
 
 
-def thumbnail(rend, saida: Path):
-    img = rend.quadro(min(3.2, rend.r.cenas[0].dur * 0.55), rend.r.cenas[0])
-    img = img.resize((1280, 720), Image.Resampling.LANCZOS)
+def _extrair_quadro(video: Path, t: float, destino: Path):
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [ffmpeg(), "-y", "-v", "error", "-ss", f"{t:.3f}", "-i", str(video), "-frames:v", "1", str(destino)],
+        check=True,
+    )
+
+
+def thumbnail(rend, saida: Path, video: Path | None = None):
     saida.parent.mkdir(parents=True, exist_ok=True)
-    img.save(saida)
+    if video and video.exists():
+        cena = next(c for c in rend.r.cenas if c.id == "p1-04")
+        tmp = saida.with_suffix(".src.png")
+        _extrair_quadro(video, cena.inicio + cena.dur * 0.70, tmp)
+        Image.open(tmp).convert("RGB").resize((1280, 720), Image.Resampling.LANCZOS).save(saida)
+        tmp.unlink(missing_ok=True)
+    else:
+        img = rend.quadro(min(3.2, rend.r.cenas[0].dur * 0.55), rend.r.cenas[0])
+        img.resize((1280, 720), Image.Resampling.LANCZOS).save(saida)
     print(f"Thumbnail: {saida}")
 
 
-def exportar_quadros_chave(rend, destino: Path):
+def exportar_quadros_chave(rend, destino: Path, video: Path | None = None):
     destino.mkdir(parents=True, exist_ok=True)
     alvos = [
         ("00-abertura", "p1-01", 0.62),
@@ -191,9 +202,12 @@ def exportar_quadros_chave(rend, destino: Path):
     gerados = []
     for nome, cid, frac in alvos:
         cena = next(c for c in rend.r.cenas if c.id == cid)
-        img = rend.quadro(cena.inicio + cena.dur * frac, cena)
+        t = cena.inicio + cena.dur * frac
         caminho = destino / f"{nome}.png"
-        img.save(caminho)
+        if video and video.exists():
+            _extrair_quadro(video, t, caminho)
+        else:
+            rend.quadro(t, cena).save(caminho)
         gerados.append(caminho)
         print(f"Quadro: {caminho}")
     return gerados
@@ -210,6 +224,7 @@ def main():
     ap.add_argument("--thumbnail", action="store_true")
     ap.add_argument("--quadros-chave", action="store_true")
     ap.add_argument("--saida")
+    ap.add_argument("--video", help="MP4 de origem para thumbnail e quadros-chave")
     a = ap.parse_args()
 
     roteiro = carregar(a.roteiro)
@@ -236,11 +251,12 @@ def main():
     if a.folha:
         folha(rend, roteiro.cenas, Path(a.saida) if a.saida else base / "folha.png")
         return
+    video = Path(a.video) if a.video else base / "pitch-curitiba-sandbox.mp4"
     if a.thumbnail:
-        thumbnail(Renderizador(roteiro, LARGURA, False), Path(a.saida) if a.saida else base / "thumbnail.png")
+        thumbnail(Renderizador(roteiro, LARGURA, False), Path(a.saida) if a.saida else base / "thumbnail.png", video)
         return
     if a.quadros_chave:
-        exportar_quadros_chave(Renderizador(roteiro, LARGURA, True), base / "frames")
+        exportar_quadros_chave(Renderizador(roteiro, LARGURA, True), base / "frames", video)
         return
 
     nome = f"{roteiro.aula}{'-rapido' if rapido else ''}.mp4"
