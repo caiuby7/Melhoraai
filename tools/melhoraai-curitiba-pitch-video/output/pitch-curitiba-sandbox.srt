@@ -1,0 +1,223 @@
+1
+00:00:00,450 --> 00:00:07,014
+Este vídeo apresenta o MelhoraAi e uma proposta de piloto sandbox em Curitiba.
+
+2
+00:00:07,214 --> 00:00:09,585
+A apresentação é ilustrativa.
+
+3
+00:00:09,585 --> 00:00:12,272
+Ela mostra o fluxo da plataforma,
+
+4
+00:00:12,272 --> 00:00:16,682
+sem afirmar adesão, resultados ou números da cidade.
+
+5
+00:00:16,832 --> 00:00:19,064
+O percurso tem seis momentos.
+
+6
+00:00:19,064 --> 00:00:25,166
+O problema urbano, o registro com foto e localização, o painel com mapa de calor,
+
+7
+00:00:25,166 --> 00:00:27,845
+o apoio da inteligência artificial,
+
+8
+00:00:27,845 --> 00:00:31,940
+o uso gratuito após a adesão e o convite ao piloto.
+
+9
+00:00:33,340 --> 00:00:37,712
+Nas cidades, problemas de zeladoria aparecem no dia a dia.
+
+10
+00:00:37,712 --> 00:00:41,564
+Um ponto de iluminação apagado, uma via danificada,
+
+11
+00:00:41,564 --> 00:00:44,680
+lixo acumulado, uma calçada irregular.
+
+12
+00:00:44,780 --> 00:00:48,158
+Para o cidadão, relatar nem sempre é simples.
+
+13
+00:00:48,158 --> 00:00:53,672
+Muitas vezes falta um caminho claro, com evidência e com o local certo.
+
+14
+00:00:53,772 --> 00:00:55,140
+Para a prefeitura,
+
+15
+00:00:55,140 --> 00:01:00,912
+o desafio seguinte é organizar pedidos espalhados e decidir o que priorizar.
+
+16
+00:01:01,012 --> 00:01:05,342
+Sem um registro padronizado, fica difícil comparar ocorrências,
+
+17
+00:01:05,342 --> 00:01:08,929
+ver concentração por região e escolher o que atender
+
+18
+00:01:08,929 --> 00:01:12,544
+primeiro com base no que foi realmente reportado.
+
+19
+00:01:13,894 --> 00:01:18,850
+No MelhoraAi, o cidadão registra a ocorrência pelo celular.
+
+20
+00:01:18,900 --> 00:01:24,912
+Ele informa o tipo do problema, anexa uma foto e envia a localização.
+
+21
+00:01:24,962 --> 00:01:29,685
+O chamado chega com evidência visual e com o ponto no mapa.
+
+22
+00:01:29,685 --> 00:01:33,134
+As telas deste vídeo são demonstrativas.
+
+23
+00:01:33,234 --> 00:01:37,251
+Esse registro reduz a dependência de relatos incompletos.
+
+24
+00:01:37,251 --> 00:01:43,230
+A prefeitura passa a ver o que aconteceu e onde, a partir do que o cidadão enviou.
+
+25
+00:01:44,580 --> 00:01:50,256
+Na prefeitura, o painel reúne as ocorrências e mostra um mapa de calor.
+
+26
+00:01:50,356 --> 00:01:53,769
+Onde há mais registros, a intensidade aumenta.
+
+27
+00:01:53,769 --> 00:01:59,224
+Isso ajuda a enxergar concentração e a organizar a fila de atendimento.
+
+28
+00:01:59,324 --> 00:02:03,168
+O mapa e os exemplos desta cena são ilustrativos,
+
+29
+00:02:03,168 --> 00:02:08,696
+montados para o sandbox, e não descrevem dados oficiais de Curitiba.
+
+30
+00:02:08,796 --> 00:02:12,906
+O painel serve para o gestor ler a fila com mais clareza.
+
+31
+00:02:12,906 --> 00:02:15,669
+Ele não substitui a análise da equipe,
+
+32
+00:02:15,669 --> 00:02:19,512
+e os valores desta tela não são indicadores reais.
+
+33
+00:02:20,862 --> 00:02:24,430
+A inteligência artificial ajuda na priorização.
+
+34
+00:02:24,430 --> 00:02:30,306
+Ela pode sugerir uma ordem de atenção a partir das ocorrências registradas.
+
+35
+00:02:30,406 --> 00:02:33,934
+Essa sugestão não decide no lugar da gestão.
+
+36
+00:02:33,934 --> 00:02:37,762
+A decisão final é sempre do servidor público.
+
+37
+00:02:37,862 --> 00:02:44,306
+O servidor confere o contexto, ajusta a prioridade e define o encaminhamento.
+
+38
+00:02:44,406 --> 00:02:47,674
+A tecnologia apoia a leitura do problema.
+
+39
+00:02:47,674 --> 00:02:52,410
+A responsabilidade da decisão permanece com a prefeitura.
+
+40
+00:02:53,760 --> 00:03:00,132
+Depois da adesão do município, o uso é gratuito para a prefeitura e para o cidadão.
+
+41
+00:03:00,232 --> 00:03:04,215
+O cidadão registra a ocorrência sem pagar pelo canal.
+
+42
+00:03:04,215 --> 00:03:08,572
+A prefeitura usa o painel para organizar o atendimento.
+
+43
+00:03:08,672 --> 00:03:11,726
+Esta fala descreve a proposta do modelo.
+
+44
+00:03:11,726 --> 00:03:15,452
+Ela não afirma que a adesão já tenha ocorrido.
+
+45
+00:03:15,552 --> 00:03:19,478
+O uso pelo cidadão depende da adesão da gestão local.
+
+46
+00:03:19,478 --> 00:03:25,884
+Sem essa adesão, esta apresentação não trata o serviço como já disponível na cidade.
+
+47
+00:03:27,234 --> 00:03:30,576
+A proposta é um piloto sandbox em Curitiba,
+
+48
+00:03:30,576 --> 00:03:34,446
+para apresentar o fluxo em ambiente controlado.
+
+49
+00:03:34,546 --> 00:03:38,226
+O recorte cobre o registro com foto e localização,
+
+50
+00:03:38,226 --> 00:03:42,917
+o painel com mapa de calor e o apoio da inteligência artificial,
+
+51
+00:03:42,917 --> 00:03:45,454
+sempre com decisão do servidor.
+
+52
+00:03:45,554 --> 00:03:48,841
+Os próximos passos são apresentar o sandbox,
+
+53
+00:03:48,841 --> 00:03:54,254
+alinhar o piloto com a gestão e definir como o município avalia o uso.
+
+54
+00:03:54,354 --> 00:03:58,734
+O convite é conversar sobre esse piloto em Curitiba.
+
+55
+00:03:58,884 --> 00:04:05,508
+Se a proposta fizer sentido para a gestão, o próximo passo é essa conversa sobre o sandbox,
+
+56
+00:04:05,508 --> 00:04:09,984
+com escopo combinado antes de qualquer uso pela população.
